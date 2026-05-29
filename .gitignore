@@ -1,0 +1,24 @@
+# ignore jupyter checkpoints
+.ipynb_checkpoints
+
+# ignore confidential raw data files
+*.csv
+*.xlsx
+*.pyc
+*.png
+*.pdf
+*.txt
+*.tsv
+
+catboost_info/
+
+*/.DS_Store
+.DS_Store
+/Daten/*/.DS_Store
+*.DS_Store
+
+# ignore log files
+*.log
+
+# do not ignore requirements
+!requirements.txt
