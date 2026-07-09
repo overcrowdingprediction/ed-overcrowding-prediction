@@ -1,8 +1,8 @@
-# Forecasting Emergency Department Overcrowding Using the CEDOCS Score – Predictable, but Not Clinically Meaningful?
+# Forecasting Emergency Department Overcrowding Using the CEDOCS Score – Predictable, but Not Actionable?
 
 Welcome to the repository for the prediction of Emergency Department (ED) overcrowding.
 We used readily available electronic health records (EHR), calendar and ambulance features to predict overcrowding based on the Community Emergency Department Overcrowding Scale (CEDOCS) score. 
-In a six-month intervention study, we introduced the ML model at one of the EDs and assessed staff perceptions of tool accuracy and stress.
+In a six-month intervention study, we introduced the ML model at one of the EDs and assessed staff perceptions of tool accuracy, actions taken based on the system’s predictions, and stress.
 
 ## About the project
 This repository aims to support researchers and practitioners by presenting the results obtained from two study sites, i.e., Hospital 1 and Hospital 2, and by facilitating the adaptation of preprocessing steps for application across hospitals throughout Germany.
@@ -24,7 +24,7 @@ This repository is divided into the following three steps
 3. Model Building
 - Prediction of overcrowding, creation of RMSE- and SHAP-figures
 4. Validity
-- Analysis of correlations between measured CEDOCS Scores and stress levels.
+- Analysis of correlations between measured CEDOCS Scores, stress levels, tool accuracy and actions taken.
 The tools folder contains standardized code snippets for preprocessing and visualization.
 
 ## What to look at first
